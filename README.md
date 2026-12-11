@@ -110,8 +110,6 @@
 
 ## Публичные документы
 
-Официальный источник актуальных версий документов платформы. Исходники живут в репозитории [`lovii-ru/lovii-docs`, папка `public/`](https://github.com/lovii-ru/lovii-docs/tree/main/public); ссылки ниже ведут на опубликованное зеркало в папке [`docs/`](https://github.com/avangard-docs/lovii-ru/tree/main/docs).
-
 | Документ | GitHub Pages | Исходник |
 |:---|:---|:---|
 | **Публичная оферта** (для покупателей) | [Открыть](https://avangard-docs.github.io/lovii-ru/docs/Публичная_оферта.html) | [исходник](https://github.com/avangard-docs/lovii-ru/blob/main/docs/Публичная_оферта.md) |
